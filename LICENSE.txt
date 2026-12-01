@@ -1,4 +1,4 @@
-Copyright © 2026 sahil Gaikwad (GSRC bane)
+Copyright © 2026 liuguoron
 
 This license covers the source code and documentation in this repository. The 3D art is
 licensed separately (CC BY 4.0) — see CREDITS.md for the attribution and scope.

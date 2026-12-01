@@ -15,7 +15,7 @@
 
 | Item | Author | License |
 | --- | --- | --- |
-| All `*.gd` code, scenes, tests and docs in this repository | sahil Gaikwad (GSRC bane) | MIT — see [LICENSE.txt](LICENSE.txt) |
+| All `*.gd` code, scenes, tests and docs in this repository | liuguoron | MIT — see [LICENSE.txt](LICENSE.txt) |
 
 ## Base project
 
