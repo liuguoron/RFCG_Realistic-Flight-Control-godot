@@ -13,6 +13,12 @@ headless regression suites with golden traces.
 > Scope note: this repository contains **only the MH-6 flight chain**. Ground vehicles, the Ka-58
 > coaxial experiment and the modular "simple" force-model prototype from the original project are
 > deliberately not included.
+<img width="1334" height="730" alt=" 2026-12-01 133637" src="https://github.com/user-attachments/assets/2bcc6ab7-2799-4d93-95e8-a916bbc23675" />
+<img width="1918" height="1020" alt="image" src="https://github.com/user-attachments/assets/647e223f-962a-4ab1-b2bb-53b29b4615ec" />
+<img width="539" height="710" alt="屏幕截图 2026-12-01 134034" src="https://github.com/user-attachments/assets/32ac67a1-76d7-4eb3-8041-4eb62d4ab23e" />
+<img width="499" height="352" alt="屏幕截图 2026-12-01 134047" src="https://github.com/user-attachments/assets/787bd91a-a4fd-494a-9f81-8ee118397301" />
+<img width="694" height="340" alt="屏幕截图 2026-12-01 134056" src="https://github.com/user-attachments/assets/39209d09-1e96-46ee-ba0a-b4c8b8dc2aa4" />
+
 
 ## Highlights
 
