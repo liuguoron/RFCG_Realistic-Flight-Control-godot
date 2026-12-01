@@ -1,0 +1,16 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bk5gjr3qs1rqc"
+
+[deps]
+
+source_file="res://tests/vehicle_framework/golden/yaw_response.csv"
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://hy1gy38736jj"
+
+[deps]
+
+source_file="res://tests/vehicle_framework/golden/pitch_dive_recovery.csv"
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

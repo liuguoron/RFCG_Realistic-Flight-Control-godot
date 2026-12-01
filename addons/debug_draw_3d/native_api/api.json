@@ -1,0 +1,5433 @@
+{
+  "hash": "058e94784fa5c1ca7c4d704f2636289f04eaa3c2",
+  "classes": {
+    "DebugDraw2DConfig": {
+      "enums": {
+        "BlockPosition": {
+          "type": "uint32_t",
+          "values": {
+            "POSITION_LEFT_TOP": "0",
+            "POSITION_RIGHT_TOP": "1",
+            "POSITION_LEFT_BOTTOM": "2",
+            "POSITION_RIGHT_BOTTOM": "3"
+          }
+        }
+      },
+      "functions": [
+        {
+          "name": "set_text_block_position",
+          "c_name": "DebugDraw2DConfig_set_text_block_position",
+          "docs": [
+            "Position of the text block"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_position",
+              "type": "DebugDraw2DConfig::BlockPosition",
+              "c_type": "DebugDraw2DConfig::BlockPosition",
+              "enum_type": {
+                "class": "DebugDraw2DConfig",
+                "name": "BlockPosition",
+                "type": "uint32_t"
+              }
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_text_block_position",
+          "c_name": "DebugDraw2DConfig_get_text_block_position",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "DebugDraw2DConfig::BlockPosition",
+            "c_type": "DebugDraw2DConfig::BlockPosition",
+            "enum_type": {
+              "class": "DebugDraw2DConfig",
+              "name": "BlockPosition",
+              "type": "uint32_t"
+            }
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_block_offset",
+          "c_name": "DebugDraw2DConfig_set_text_block_offset",
+          "docs": [
+            "Offset from the corner selected in 'set_text_block_position'"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_offset",
+              "type": "const godot::Vector2i &",
+              "c_type": "const godot::Vector2i",
+              "basic_godot_type": "godot::Vector2i"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_text_block_offset",
+          "c_name": "DebugDraw2DConfig_get_text_block_offset",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "godot::Vector2i",
+            "c_type": "godot::Vector2i",
+            "basic_godot_type": "godot::Vector2i"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_padding",
+          "c_name": "DebugDraw2DConfig_set_text_padding",
+          "docs": [
+            "Text padding for each line"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_padding",
+              "type": "const godot::Vector2i &",
+              "c_type": "const godot::Vector2i",
+              "basic_godot_type": "godot::Vector2i"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_text_padding",
+          "c_name": "DebugDraw2DConfig_get_text_padding",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "godot::Vector2i",
+            "c_type": "godot::Vector2i",
+            "basic_godot_type": "godot::Vector2i"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_default_duration",
+          "c_name": "DebugDraw2DConfig_set_text_default_duration",
+          "docs": [
+            "How long the text remains visible after creation."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_duration",
+              "type": "const real_t &",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_text_default_duration",
+          "c_name": "DebugDraw2DConfig_get_text_default_duration",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "real_t",
+            "c_type": "real_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_default_size",
+          "c_name": "DebugDraw2DConfig_set_text_default_size",
+          "docs": [
+            "Default text size"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_size",
+              "type": "const int &",
+              "c_type": "const int"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_text_default_size",
+          "c_name": "DebugDraw2DConfig_get_text_default_size",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int",
+            "c_type": "int"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_foreground_color",
+          "c_name": "DebugDraw2DConfig_set_text_foreground_color",
+          "docs": [
+            "Default color of the text"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_new_color",
+              "type": "const godot::Color &",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_text_foreground_color",
+          "c_name": "DebugDraw2DConfig_get_text_foreground_color",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "godot::Color",
+            "c_type": "godot::Color",
+            "basic_godot_type": "godot::Color"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_background_color",
+          "c_name": "DebugDraw2DConfig_set_text_background_color",
+          "docs": [
+            "Background color of the text"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_new_color",
+              "type": "const godot::Color &",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_text_background_color",
+          "c_name": "DebugDraw2DConfig_get_text_background_color",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "godot::Color",
+            "c_type": "godot::Color",
+            "basic_godot_type": "godot::Color"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_custom_font",
+          "c_name": "DebugDraw2DConfig_set_text_custom_font",
+          "docs": [
+            "Custom text Font"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_custom_font",
+              "type": "const Ref<godot::Font> &",
+              "c_type": "const uint64_t",
+              "ref_class": "godot::Font"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_text_custom_font",
+          "c_name": "DebugDraw2DConfig_get_text_custom_font",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "Ref<godot::Font>",
+            "c_type": "const uint64_t",
+            "ref_class": "godot::Font"
+          },
+          "self_return": false
+        },
+        {
+          "name": "create",
+          "c_name": "DebugDraw2DConfig_create",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "void *",
+            "c_type": "void *"
+          },
+          "self_return": false,
+          "private": true
+        },
+        {
+          "name": "create_nullptr",
+          "c_name": "DebugDraw2DConfig_create_nullptr",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "void *",
+            "c_type": "void *"
+          },
+          "self_return": false,
+          "private": true
+        },
+        {
+          "name": "destroy",
+          "c_name": "DebugDraw2DConfig_destroy",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "private": true
+        }
+      ],
+      "type": "refcounted",
+      "docs": [
+        "@brief",
+        "This is a class for storing part of the DebugDraw2D configuration.",
+        "",
+        "You can use DebugDraw2D.get_config to get the current instance of the configuration."
+      ],
+      "properties": [
+        {
+          "name": "text_block_position",
+          "return": {
+            "type": "DebugDraw2DConfig::BlockPosition",
+            "c_type": "DebugDraw2DConfig::BlockPosition",
+            "enum_type": {
+              "class": "DebugDraw2DConfig",
+              "name": "BlockPosition",
+              "type": "uint32_t"
+            }
+          },
+          "set": "set_text_block_position",
+          "get": "get_text_block_position"
+        },
+        {
+          "name": "text_block_offset",
+          "return": {
+            "type": "godot::Vector2i",
+            "c_type": "godot::Vector2i",
+            "basic_godot_type": "godot::Vector2i"
+          },
+          "set": "set_text_block_offset",
+          "get": "get_text_block_offset"
+        },
+        {
+          "name": "text_padding",
+          "return": {
+            "type": "godot::Vector2i",
+            "c_type": "godot::Vector2i",
+            "basic_godot_type": "godot::Vector2i"
+          },
+          "set": "set_text_padding",
+          "get": "get_text_padding"
+        },
+        {
+          "name": "text_default_duration",
+          "return": {
+            "type": "real_t",
+            "c_type": "real_t"
+          },
+          "set": "set_text_default_duration",
+          "get": "get_text_default_duration"
+        },
+        {
+          "name": "text_default_size",
+          "return": {
+            "type": "int",
+            "c_type": "int"
+          },
+          "set": "set_text_default_size",
+          "get": "get_text_default_size"
+        },
+        {
+          "name": "text_foreground_color",
+          "return": {
+            "type": "godot::Color",
+            "c_type": "godot::Color",
+            "basic_godot_type": "godot::Color"
+          },
+          "set": "set_text_foreground_color",
+          "get": "get_text_foreground_color"
+        },
+        {
+          "name": "text_background_color",
+          "return": {
+            "type": "godot::Color",
+            "c_type": "godot::Color",
+            "basic_godot_type": "godot::Color"
+          },
+          "set": "set_text_background_color",
+          "get": "get_text_background_color"
+        },
+        {
+          "name": "text_custom_font",
+          "return": {
+            "type": "Ref<godot::Font>",
+            "c_type": "const uint64_t",
+            "ref_class": "godot::Font"
+          },
+          "set": "set_text_custom_font",
+          "get": "get_text_custom_font"
+        }
+      ]
+    },
+    "DebugDraw2D": {
+      "enums": {},
+      "functions": [
+        {
+          "name": "set_debug_enabled",
+          "c_name": "DebugDraw2D_set_debug_enabled",
+          "docs": [
+            "Set whether debug drawing works or not."
+          ],
+          "args": [
+            {
+              "name": "_state",
+              "type": "const bool &",
+              "c_type": "const bool"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "is_debug_enabled",
+          "c_name": "DebugDraw2D_is_debug_enabled",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_config",
+          "c_name": "DebugDraw2D_set_config",
+          "docs": [
+            "Set the configuration global for everything in DebugDraw2D."
+          ],
+          "args": [
+            {
+              "name": "_cfg",
+              "type": "Ref<DebugDraw2DConfig>",
+              "c_type": "Ref<DebugDraw2DConfig>"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_config",
+          "c_name": "DebugDraw2D_get_config",
+          "docs": [
+            "Get the DebugDraw2DConfig."
+          ],
+          "args": [],
+          "return": {
+            "type": "Ref<DebugDraw2DConfig>",
+            "c_type": "Ref<DebugDraw2DConfig>"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_custom_canvas",
+          "c_name": "DebugDraw2D_set_custom_canvas",
+          "docs": [
+            "Set a custom Control to be used as the canvas for drawing the graphic.",
+            "",
+            "You can use any Control, even one that is in a different window."
+          ],
+          "args": [
+            {
+              "name": "_canvas",
+              "type": "const uint64_t",
+              "c_type": "const uint64_t",
+              "object_class": "godot::Control"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_custom_canvas",
+          "c_name": "DebugDraw2D_get_custom_canvas",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "const uint64_t",
+            "c_type": "const uint64_t",
+            "object_class": "godot::Control"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_render_stats",
+          "c_name": "DebugDraw2D_get_render_stats",
+          "docs": [
+            "Returns the DebugDraw2DStats instance with the current statistics.",
+            "",
+            "Some data can be delayed by 1 frame."
+          ],
+          "args": [],
+          "return": {
+            "type": "Ref<DebugDraw2DStats>",
+            "c_type": "Ref<DebugDraw2DStats>"
+          },
+          "self_return": false
+        },
+        {
+          "name": "clear_all",
+          "c_name": "DebugDraw2D_clear_all",
+          "docs": [
+            "Clear all 2D objects"
+          ],
+          "args": [],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "begin_text_group_c",
+          "c_name": "DebugDraw2D_begin_text_group_c",
+          "docs": [
+            "Begin a text group to which all of the following text from DebugDraw2D.set_text will be added",
+            "",
+            "@param group_title Group title and ID",
+            "@param group_priority Group priority based on which groups will be sorted from top to bottom.",
+            "@param group_color Main color of the group",
+            "@param show_title Whether to show the title",
+            "@param title_size Title font size",
+            "@param text_size Text font size"
+          ],
+          "args": [
+            {
+              "name": "group_title_string",
+              "type": "const char *",
+              "c_type": "const char *"
+            },
+            {
+              "name": "group_priority",
+              "type": "int",
+              "default": "0",
+              "c_type": "int"
+            },
+            {
+              "name": "group_color",
+              "type": "godot::Color",
+              "default": "godot::Color(0.96f, 0.96f, 0.96f, 1.0f)",
+              "c_type": "godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "show_title",
+              "type": "bool",
+              "default": "true",
+              "c_type": "bool"
+            },
+            {
+              "name": "title_size",
+              "type": "int",
+              "default": "-1",
+              "c_type": "int"
+            },
+            {
+              "name": "text_size",
+              "type": "int",
+              "default": "-1",
+              "c_type": "int"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "arg_arrays": [
+            {
+              "data_name": "group_title_string",
+              "data_idx": 0,
+              "array_type": "godot::String",
+              "is_const": true
+            }
+          ]
+        },
+        {
+          "name": "end_text_group",
+          "c_name": "DebugDraw2D_end_text_group",
+          "docs": [
+            "Ends the text group. Should be called after DebugDraw2D.begin_text_group.",
+            "",
+            "If you need to create multiple groups, just call DebugDraw2D.begin_text_group again and this function at the end."
+          ],
+          "args": [],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_c",
+          "c_name": "DebugDraw2D_set_text_c",
+          "docs": [
+            "Add or update text in an overlay",
+            "",
+            "@param key Left value if 'value' is set, otherwise the entire string is 'key'",
+            "@param value Value of field",
+            "@param priority Priority of this line. Lower value is higher position",
+            "@param color_of_value Value color",
+            "@param duration Expiration time"
+          ],
+          "args": [
+            {
+              "name": "key_string",
+              "type": "const char *",
+              "c_type": "const char *"
+            },
+            {
+              "name": "value_string",
+              "type": "const char *",
+              "default": "\"\"",
+              "c_type": "const char *"
+            },
+            {
+              "name": "priority",
+              "type": "int",
+              "default": "0",
+              "c_type": "int"
+            },
+            {
+              "name": "color_of_value",
+              "type": "godot::Color",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "real_t",
+              "default": "-1",
+              "c_type": "real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "arg_arrays": [
+            {
+              "data_name": "key_string",
+              "data_idx": 0,
+              "array_type": "godot::String",
+              "is_const": true
+            },
+            {
+              "data_name": "value_string",
+              "data_idx": 1,
+              "array_type": "godot::String",
+              "is_const": true
+            }
+          ]
+        },
+        {
+          "name": "clear_texts",
+          "c_name": "DebugDraw2D_clear_texts",
+          "docs": [
+            "Clear all text"
+          ],
+          "args": [],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        }
+      ],
+      "type": "singleton",
+      "docs": [
+        "@brief",
+        "Singleton class for calling debugging 2D methods.",
+        "",
+        "Currently, this class supports drawing an overlay with text."
+      ],
+      "properties": [
+        {
+          "name": "debug_enabled",
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "set": "set_debug_enabled",
+          "get": "is_debug_enabled"
+        },
+        {
+          "name": "config",
+          "return": {
+            "type": "Ref<DebugDraw2DConfig>",
+            "c_type": "Ref<DebugDraw2DConfig>"
+          },
+          "set": "set_config",
+          "get": "get_config"
+        },
+        {
+          "name": "custom_canvas",
+          "return": {
+            "type": "const uint64_t",
+            "c_type": "const uint64_t",
+            "object_class": "godot::Control"
+          },
+          "set": "set_custom_canvas",
+          "get": "get_custom_canvas"
+        }
+      ]
+    },
+    "DebugDraw2DStats": {
+      "enums": {},
+      "functions": [
+        {
+          "name": "get_overlay_text_groups",
+          "c_name": "DebugDraw2DStats_get_overlay_text_groups",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_overlay_text_groups",
+          "c_name": "DebugDraw2DStats_set_overlay_text_groups",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_overlay_text_lines",
+          "c_name": "DebugDraw2DStats_get_overlay_text_lines",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_overlay_text_lines",
+          "c_name": "DebugDraw2DStats_set_overlay_text_lines",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "create",
+          "c_name": "DebugDraw2DStats_create",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "void *",
+            "c_type": "void *"
+          },
+          "self_return": false,
+          "private": true
+        },
+        {
+          "name": "create_nullptr",
+          "c_name": "DebugDraw2DStats_create_nullptr",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "void *",
+            "c_type": "void *"
+          },
+          "self_return": false,
+          "private": true
+        },
+        {
+          "name": "destroy",
+          "c_name": "DebugDraw2DStats_destroy",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "private": true
+        }
+      ],
+      "type": "refcounted",
+      "docs": [
+        "@brief",
+        "You can get basic statistics about 2D rendering from this class.",
+        "",
+        "All names try to reflect what they mean.",
+        "",
+        "To get an instance of this class with current statistics, use DebugDraw2D.get_render_stats."
+      ],
+      "properties": [
+        {
+          "name": "overlay_text_groups",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_overlay_text_groups",
+          "get": "get_overlay_text_groups"
+        },
+        {
+          "name": "overlay_text_lines",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_overlay_text_lines",
+          "get": "get_overlay_text_lines"
+        }
+      ]
+    },
+    "DebugDraw3DConfig": {
+      "enums": {
+        "CullingMode": {
+          "type": "uint32_t",
+          "values": {
+            "FRUSTUM_DISABLED": "0",
+            "FRUSTUM_ROUGH": "1",
+            "FRUSTUM_PRECISE": "2"
+          }
+        }
+      },
+      "functions": [
+        {
+          "name": "set_freeze_3d_render",
+          "c_name": "DebugDraw3DConfig_set_freeze_3d_render",
+          "docs": [
+            "Set whether debug 3D graphics rendering is frozen.",
+            "This means that previously created geometry will not be updated until set to false or until DebugDraw3D.clear_all is called."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_state",
+              "type": "const bool &",
+              "c_type": "const bool"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "is_freeze_3d_render",
+          "c_name": "DebugDraw3DConfig_is_freeze_3d_render",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_visible_instance_bounds",
+          "c_name": "DebugDraw3DConfig_set_visible_instance_bounds",
+          "docs": [
+            "Set whether the boundaries of instances are displayed.",
+            "Based on these boundaries, instances are culled if set_use_frustum_culling is activated."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_state",
+              "type": "const bool &",
+              "c_type": "const bool"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "is_visible_instance_bounds",
+          "c_name": "DebugDraw3DConfig_is_visible_instance_bounds",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_use_frustum_culling",
+          "c_name": "DebugDraw3DConfig_set_use_frustum_culling",
+          "docs": [
+            "@deprecated",
+            "Set whether frustum culling is used.",
+            "This is a wrapper over DebugDraw3DConfig.set_frustum_culling_mode and exists for compatibility with older versions.",
+            "",
+            "@note",
+            "Enabling or disabling this option does not affect the rough culling based on the camera's AABB of frustum.",
+            "This option enables more accurate culling based on the camera's frustum planes."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_state",
+              "type": "const bool &",
+              "c_type": "const bool"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "is_use_frustum_culling",
+          "c_name": "DebugDraw3DConfig_is_use_frustum_culling",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_frustum_culling_mode",
+          "c_name": "DebugDraw3DConfig_set_frustum_culling_mode",
+          "docs": [
+            "Set frustum culling mode."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_mode",
+              "type": "const DebugDraw3DConfig::CullingMode",
+              "c_type": "const DebugDraw3DConfig::CullingMode",
+              "enum_type": {
+                "class": "DebugDraw3DConfig",
+                "name": "CullingMode",
+                "type": "uint32_t"
+              }
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_frustum_culling_mode",
+          "c_name": "DebugDraw3DConfig_get_frustum_culling_mode",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "DebugDraw3DConfig::CullingMode",
+            "c_type": "DebugDraw3DConfig::CullingMode",
+            "enum_type": {
+              "class": "DebugDraw3DConfig",
+              "name": "CullingMode",
+              "type": "uint32_t"
+            }
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_frustum_length_scale",
+          "c_name": "DebugDraw3DConfig_set_frustum_length_scale",
+          "docs": [
+            "Change the distance between the Far and Near Planes of the Viewport's Camera3D."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_distance",
+              "type": "const real_t &",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_frustum_length_scale",
+          "c_name": "DebugDraw3DConfig_get_frustum_length_scale",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "real_t",
+            "c_type": "real_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_force_use_camera_from_scene",
+          "c_name": "DebugDraw3DConfig_set_force_use_camera_from_scene",
+          "docs": [
+            "Set the forced use of the scene camera instead of the editor camera."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_state",
+              "type": "const bool &",
+              "c_type": "const bool"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "is_force_use_camera_from_scene",
+          "c_name": "DebugDraw3DConfig_is_force_use_camera_from_scene",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_geometry_render_layers",
+          "c_name": "DebugDraw3DConfig_set_geometry_render_layers",
+          "docs": [
+            "Set the visibility layer on which the 3D geometry will be drawn.",
+            "Similar to using VisualInstance3D.layers."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_layers",
+              "type": "const int32_t &",
+              "c_type": "const int32_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_geometry_render_layers",
+          "c_name": "DebugDraw3DConfig_get_geometry_render_layers",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int32_t",
+            "c_type": "int32_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_line_hit_color",
+          "c_name": "DebugDraw3DConfig_set_line_hit_color",
+          "docs": [
+            "Set the default color for the collision point of DebugDraw3D.draw_line_hit."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_new_color",
+              "type": "const godot::Color &",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_line_hit_color",
+          "c_name": "DebugDraw3DConfig_get_line_hit_color",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "godot::Color",
+            "c_type": "godot::Color",
+            "basic_godot_type": "godot::Color"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_line_after_hit_color",
+          "c_name": "DebugDraw3DConfig_set_line_after_hit_color",
+          "docs": [
+            "Set the default color for the line after the collision point of DebugDraw3D.draw_line_hit."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_new_color",
+              "type": "const godot::Color &",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_line_after_hit_color",
+          "c_name": "DebugDraw3DConfig_get_line_after_hit_color",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "godot::Color",
+            "c_type": "godot::Color",
+            "basic_godot_type": "godot::Color"
+          },
+          "self_return": false
+        },
+        {
+          "name": "create",
+          "c_name": "DebugDraw3DConfig_create",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "void *",
+            "c_type": "void *"
+          },
+          "self_return": false,
+          "private": true
+        },
+        {
+          "name": "create_nullptr",
+          "c_name": "DebugDraw3DConfig_create_nullptr",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "void *",
+            "c_type": "void *"
+          },
+          "self_return": false,
+          "private": true
+        },
+        {
+          "name": "destroy",
+          "c_name": "DebugDraw3DConfig_destroy",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "private": true
+        }
+      ],
+      "type": "refcounted",
+      "docs": [
+        "@brief",
+        "This is a class for storing part of the DebugDraw3D configuration.",
+        "",
+        "You can use DebugDraw3D.get_config to get the current instance of the configuration."
+      ],
+      "properties": [
+        {
+          "name": "freeze_3d_render",
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "set": "set_freeze_3d_render",
+          "get": "is_freeze_3d_render"
+        },
+        {
+          "name": "visible_instance_bounds",
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "set": "set_visible_instance_bounds",
+          "get": "is_visible_instance_bounds"
+        },
+        {
+          "name": "use_frustum_culling",
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "set": "set_use_frustum_culling",
+          "get": "is_use_frustum_culling"
+        },
+        {
+          "name": "frustum_culling_mode",
+          "return": {
+            "type": "DebugDraw3DConfig::CullingMode",
+            "c_type": "DebugDraw3DConfig::CullingMode",
+            "enum_type": {
+              "class": "DebugDraw3DConfig",
+              "name": "CullingMode",
+              "type": "uint32_t"
+            }
+          },
+          "set": "set_frustum_culling_mode",
+          "get": "get_frustum_culling_mode"
+        },
+        {
+          "name": "frustum_length_scale",
+          "return": {
+            "type": "real_t",
+            "c_type": "real_t"
+          },
+          "set": "set_frustum_length_scale",
+          "get": "get_frustum_length_scale"
+        },
+        {
+          "name": "force_use_camera_from_scene",
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "set": "set_force_use_camera_from_scene",
+          "get": "is_force_use_camera_from_scene"
+        },
+        {
+          "name": "geometry_render_layers",
+          "return": {
+            "type": "int32_t",
+            "c_type": "int32_t"
+          },
+          "set": "set_geometry_render_layers",
+          "get": "get_geometry_render_layers"
+        },
+        {
+          "name": "line_hit_color",
+          "return": {
+            "type": "godot::Color",
+            "c_type": "godot::Color",
+            "basic_godot_type": "godot::Color"
+          },
+          "set": "set_line_hit_color",
+          "get": "get_line_hit_color"
+        },
+        {
+          "name": "line_after_hit_color",
+          "return": {
+            "type": "godot::Color",
+            "c_type": "godot::Color",
+            "basic_godot_type": "godot::Color"
+          },
+          "set": "set_line_after_hit_color",
+          "get": "get_line_after_hit_color"
+        }
+      ]
+    },
+    "DebugDraw3DScopeConfig": {
+      "enums": {},
+      "functions": [
+        {
+          "name": "set_thickness_selfreturn",
+          "c_name": "DebugDraw3DScopeConfig_set_thickness_selfreturn",
+          "docs": [
+            "Set the thickness of the volumetric lines. If the value is 0, the standard wireframe rendering will be used.",
+            "",
+            "[THERE WAS AN IMAGE]"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_value",
+              "type": "const real_t &",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": true
+        },
+        {
+          "name": "get_thickness",
+          "c_name": "DebugDraw3DScopeConfig_get_thickness",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "real_t",
+            "c_type": "real_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_center_brightness_selfreturn",
+          "c_name": "DebugDraw3DScopeConfig_set_center_brightness_selfreturn",
+          "docs": [
+            "Set the brightness of the central part of the volumetric lines.",
+            "",
+            "[THERE WAS AN IMAGE]"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_value",
+              "type": "const real_t &",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": true
+        },
+        {
+          "name": "get_center_brightness",
+          "c_name": "DebugDraw3DScopeConfig_get_center_brightness",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "real_t",
+            "c_type": "real_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_hd_sphere_selfreturn",
+          "c_name": "DebugDraw3DScopeConfig_set_hd_sphere_selfreturn",
+          "docs": [
+            "Set the mesh density of the sphere",
+            "",
+            "[THERE WAS AN IMAGE]"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_value",
+              "type": "const bool &",
+              "c_type": "const bool"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": true
+        },
+        {
+          "name": "is_hd_sphere",
+          "c_name": "DebugDraw3DScopeConfig_is_hd_sphere",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_plane_size_selfreturn",
+          "c_name": "DebugDraw3DScopeConfig_set_plane_size_selfreturn",
+          "docs": [
+            "Set the size of the `Plane` in DebugDraw3D.draw_plane. If set to `INF`, the `Far` parameter of the current camera will be used.",
+            "",
+            "[THERE WAS AN IMAGE]"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_value",
+              "type": "const real_t &",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": true
+        },
+        {
+          "name": "get_plane_size",
+          "c_name": "DebugDraw3DScopeConfig_get_plane_size",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "real_t",
+            "c_type": "real_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_transform_selfreturn",
+          "c_name": "DebugDraw3DScopeConfig_set_transform_selfreturn",
+          "docs": [
+            "Set the base/local `transform` relative to which the shapes will be drawn.",
+            "",
+            "[THERE WAS AN IMAGE]"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_value",
+              "type": "const godot::Transform3D &",
+              "c_type": "const godot::Transform3D",
+              "basic_godot_type": "godot::Transform3D"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": true
+        },
+        {
+          "name": "get_transform",
+          "c_name": "DebugDraw3DScopeConfig_get_transform",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "godot::Transform3D",
+            "c_type": "godot::Transform3D",
+            "basic_godot_type": "godot::Transform3D"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_outline_color_selfreturn",
+          "c_name": "DebugDraw3DScopeConfig_set_text_outline_color_selfreturn",
+          "docs": [
+            "Set the `outline` color in DebugDraw3D.draw_text.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@warning",
+            "Frequent unsystematic changes to this property can lead to significant performance degradation."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_value",
+              "type": "const godot::Color &",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": true
+        },
+        {
+          "name": "get_text_outline_color",
+          "c_name": "DebugDraw3DScopeConfig_get_text_outline_color",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "godot::Color",
+            "c_type": "godot::Color",
+            "basic_godot_type": "godot::Color"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_outline_size_selfreturn",
+          "c_name": "DebugDraw3DScopeConfig_set_text_outline_size_selfreturn",
+          "docs": [
+            "Set the size of the `outline` in DebugDraw3D.draw_text.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@warning",
+            "Frequent unsystematic changes to this property can lead to significant performance degradation."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_value",
+              "type": "const int32_t &",
+              "c_type": "const int32_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": true
+        },
+        {
+          "name": "get_text_outline_size",
+          "c_name": "DebugDraw3DScopeConfig_get_text_outline_size",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int32_t",
+            "c_type": "int32_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_fixed_size_selfreturn",
+          "c_name": "DebugDraw3DScopeConfig_set_text_fixed_size_selfreturn",
+          "docs": [
+            "Makes the text in DebugDraw3D.draw_text the same size regardless of distance.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@warning",
+            "Frequent unsystematic changes to this property can lead to significant performance degradation."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_value",
+              "type": "const bool &",
+              "c_type": "const bool"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": true
+        },
+        {
+          "name": "get_text_fixed_size",
+          "c_name": "DebugDraw3DScopeConfig_get_text_fixed_size",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_text_font_selfreturn",
+          "c_name": "DebugDraw3DScopeConfig_set_text_font_selfreturn",
+          "docs": [
+            "Set the font of the text in DebugDraw3D.draw_text.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@warning",
+            "Frequent unsystematic changes to this property can lead to significant performance degradation."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_value",
+              "type": "const Ref<godot::Font> &",
+              "c_type": "const uint64_t",
+              "ref_class": "godot::Font"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": true
+        },
+        {
+          "name": "get_text_font",
+          "c_name": "DebugDraw3DScopeConfig_get_text_font",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "Ref<godot::Font>",
+            "c_type": "const uint64_t",
+            "ref_class": "godot::Font"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_viewport_selfreturn",
+          "c_name": "DebugDraw3DScopeConfig_set_viewport_selfreturn",
+          "docs": [
+            "Set which Viewport will be used to get World3D.",
+            "",
+            "If the World3D of this Viewport has not been used before,",
+            "then the owner of this World3D will be found in the current branch of the tree,",
+            "and special observer nodes will be added to it.",
+            "",
+            "@note",
+            "Objects created for a specific Viewport will use only one camera related to that Viewport for culling."
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_value",
+              "type": "const uint64_t",
+              "c_type": "const uint64_t",
+              "object_class": "godot::Viewport"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": true
+        },
+        {
+          "name": "get_viewport",
+          "c_name": "DebugDraw3DScopeConfig_get_viewport",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "const uint64_t",
+            "c_type": "const uint64_t",
+            "object_class": "godot::Viewport"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_no_depth_test_selfreturn",
+          "c_name": "DebugDraw3DScopeConfig_set_no_depth_test_selfreturn",
+          "docs": [
+            "Set whether the `depth_test_disabled` flag is added or not in the shaders of the debug shapes.",
+            "",
+            "@note",
+            "It may cause artifacts when drawing volumetric objects.",
+            "",
+            "[THERE WAS AN IMAGE]"
+          ],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "_value",
+              "type": "const bool &",
+              "c_type": "const bool"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": true
+        },
+        {
+          "name": "is_no_depth_test",
+          "c_name": "DebugDraw3DScopeConfig_is_no_depth_test",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "self_return": false
+        },
+        {
+          "name": "create",
+          "c_name": "DebugDraw3DScopeConfig_create",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "void *",
+            "c_type": "void *"
+          },
+          "self_return": false,
+          "private": true
+        },
+        {
+          "name": "create_nullptr",
+          "c_name": "DebugDraw3DScopeConfig_create_nullptr",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "void *",
+            "c_type": "void *"
+          },
+          "self_return": false,
+          "private": true
+        },
+        {
+          "name": "destroy",
+          "c_name": "DebugDraw3DScopeConfig_destroy",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "private": true
+        }
+      ],
+      "type": "refcounted",
+      "docs": [
+        "@brief",
+        "This class is used to override scope parameters for DebugDraw3D.",
+        "",
+        "`Scope` means that these overridden parameters will affect the drawn geometry until it exits the current scope.",
+        "",
+        "To create it, use DebugDraw3D.new_scoped_config.",
+        "Immediately after creation, you can change the values and save the reference in a variable.",
+        "",
+        "@warning",
+        "But the main thing is not to save it outside the method or in other objects.",
+        "After leaving the scope, this object should be deleted.",
+        "",
+        "---",
+        "@warning",
+        "Also, you can't use scope config between `await`s unless this object is freed before `await`.",
+        "So, narrow the scope if you want to use `await` and DebugDraw3DScopeConfig in the same method.",
+        "Or set the value of the variable to `null` so that the object is cleared due to lack of references.",
+        "```python",
+        "# Bad example",
+        "var _s = DebugDraw3D.new_scoped_config().set_thickness(0.3)",
+        "DebugDraw3D.draw_box(Vector3.ZERO, Quaternion.IDENTITY, Vector3.ONE)",
+        "await get_tree().process_frame",
+        "# your code...",
+        "",
+        "# Good example",
+        "if true:",
+        "\tvar _s = DebugDraw3D.new_scoped_config().set_thickness(0.3)",
+        "\tDebugDraw3D.draw_box(Vector3.ZERO, Quaternion.IDENTITY, Vector3.ONE)",
+        "await get_tree().process_frame",
+        "# your code...",
+        "```",
+        "",
+        "### Examples:",
+        "```python",
+        "var _s = DebugDraw3D.new_scoped_config().set_thickness(0.025).set_center_brightness(0.7)",
+        "DebugDraw3D.draw_grid_xf(%Grid.global_transform, Vector2i(10,10), Color.LIGHT_GRAY)",
+        "```",
+        "",
+        "```cs",
+        "using (var s = DebugDraw3D.NewScopedConfig().SetThickness(0))",
+        "    DebugDraw3D.DrawCameraFrustum(dCamera, Colors.DarkOrange);",
+        "```"
+      ],
+      "properties": []
+    },
+    "DebugDraw3D": {
+      "enums": {
+        "PointType": {
+          "type": "uint32_t",
+          "values": {
+            "POINT_TYPE_SQUARE": "0",
+            "POINT_TYPE_SPHERE": "1"
+          }
+        }
+      },
+      "functions": [
+        {
+          "name": "new_scoped_config",
+          "c_name": "DebugDraw3D_new_scoped_config",
+          "docs": [
+            "Create a new DebugDraw3DScopeConfig instance and register it.",
+            "",
+            "This class allows you to override some parameters within scope for the following `draw_*` calls.",
+            "",
+            "Store this instance in a local variable inside the method."
+          ],
+          "args": [],
+          "return": {
+            "type": "Ref<DebugDraw3DScopeConfig>",
+            "c_type": "Ref<DebugDraw3DScopeConfig>"
+          },
+          "self_return": false
+        },
+        {
+          "name": "scoped_config",
+          "c_name": "DebugDraw3D_scoped_config",
+          "docs": [
+            "Returns the default scope settings that will be applied at the start of each new frame.",
+            "",
+            "Default values can be overridden in the project settings `debug_draw_3d/settings/3d/volumetric_defaults`.",
+            "",
+            "@note",
+            "When used in a managed language, this is not mandatory, but it is recommended to finish the `scoped_config()` configuration with a dispose.",
+            "This will reduce the number of objects awaiting removal by the garbage collector.",
+            "```cs",
+            "DebugDraw3D.ScopedConfig().SetThickness(debug_thickness).Dispose();",
+            "```"
+          ],
+          "args": [],
+          "return": {
+            "type": "Ref<DebugDraw3DScopeConfig>",
+            "c_type": "Ref<DebugDraw3DScopeConfig>"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_config",
+          "c_name": "DebugDraw3D_set_config",
+          "docs": [
+            "Set the configuration global for everything in DebugDraw3D."
+          ],
+          "args": [
+            {
+              "name": "cfg",
+              "type": "Ref<DebugDraw3DConfig>",
+              "c_type": "Ref<DebugDraw3DConfig>"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_config",
+          "c_name": "DebugDraw3D_get_config",
+          "docs": [
+            "Get the DebugDraw3DConfig."
+          ],
+          "args": [],
+          "return": {
+            "type": "Ref<DebugDraw3DConfig>",
+            "c_type": "Ref<DebugDraw3DConfig>"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_debug_enabled",
+          "c_name": "DebugDraw3D_set_debug_enabled",
+          "docs": [
+            "Set whether debug drawing works or not."
+          ],
+          "args": [
+            {
+              "name": "state",
+              "type": "const bool &",
+              "c_type": "const bool"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "is_debug_enabled",
+          "c_name": "DebugDraw3D_is_debug_enabled",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_render_stats",
+          "c_name": "DebugDraw3D_get_render_stats",
+          "docs": [
+            "Returns an instance of DebugDraw3DStats with the current statistics.",
+            "",
+            "Some data can be delayed by 1 frame."
+          ],
+          "args": [],
+          "return": {
+            "type": "Ref<DebugDraw3DStats>",
+            "c_type": "Ref<DebugDraw3DStats>"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_render_stats_for_world",
+          "c_name": "DebugDraw3D_get_render_stats_for_world",
+          "docs": [
+            "Returns an instance of DebugDraw3DStats with the current statistics for the World3D of the Viewport.",
+            "",
+            "Some data can be delayed by 1 frame."
+          ],
+          "args": [
+            {
+              "name": "viewport",
+              "type": "const uint64_t",
+              "c_type": "const uint64_t",
+              "object_class": "godot::Viewport"
+            }
+          ],
+          "return": {
+            "type": "Ref<DebugDraw3DStats>",
+            "c_type": "Ref<DebugDraw3DStats>"
+          },
+          "self_return": false
+        },
+        {
+          "name": "regenerate_geometry_meshes",
+          "c_name": "DebugDraw3D_regenerate_geometry_meshes",
+          "docs": [
+            "Regenerate meshes.",
+            "",
+            "Can be useful if you want to change some project settings and not restart the project."
+          ],
+          "args": [],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "clear_all",
+          "c_name": "DebugDraw3D_clear_all",
+          "docs": [
+            "Clear all 3D geometry"
+          ],
+          "args": [],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_sphere",
+          "c_name": "DebugDraw3D_draw_sphere",
+          "docs": [
+            "Draw a sphere",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param position Center of the sphere",
+            "@param radius Sphere radius",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "position",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "radius",
+              "type": "const real_t &",
+              "default": "0.5f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_sphere_xf",
+          "c_name": "DebugDraw3D_draw_sphere_xf",
+          "docs": [
+            "Draw a sphere with a radius of 0.5",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param transform Sphere transform",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "transform",
+              "type": "const godot::Transform3D &",
+              "c_type": "const godot::Transform3D",
+              "basic_godot_type": "godot::Transform3D"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_capsule",
+          "c_name": "DebugDraw3D_draw_capsule",
+          "docs": [
+            "Draw a vertical capsule",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@note",
+            "A capsule will not be displayed if the height or radius is approximately equal to or less than zero.",
+            "",
+            "---",
+            "@note",
+            "If you need to apply additional transformations, you can use DebugDraw3DScopeConfig.set_transform.",
+            "",
+            "@param position Capsule position",
+            "@param rotation Capsule rotation",
+            "@param radius Capsule radius",
+            "@param height Capsule height including caps. Based on this value, the actual radius of the capsule will be calculated.",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "position",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "rotation",
+              "type": "const godot::Quaternion &",
+              "c_type": "const godot::Quaternion",
+              "basic_godot_type": "godot::Quaternion"
+            },
+            {
+              "name": "radius",
+              "type": "const real_t &",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "height",
+              "type": "const real_t &",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_capsule_ab",
+          "c_name": "DebugDraw3D_draw_capsule_ab",
+          "docs": [
+            "Draw a capsule between points A and B with the desired radius.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@note",
+            "A capsule will not be displayed if the distance between points A and B or the radius is approximately equal to or less than zero.",
+            "",
+            "@param a First pole of the capsule",
+            "@param b Second pole of the capsule",
+            "@param radius Capsule radius",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "a",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "b",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "radius",
+              "type": "const real_t &",
+              "default": "0.5f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_cylinder",
+          "c_name": "DebugDraw3D_draw_cylinder",
+          "docs": [
+            "Draw a vertical cylinder with radius 1.0 (x, z) and height 1.0 (y)",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param transform Cylinder transform",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "transform",
+              "type": "const godot::Transform3D &",
+              "c_type": "const godot::Transform3D",
+              "basic_godot_type": "godot::Transform3D"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_cylinder_ab",
+          "c_name": "DebugDraw3D_draw_cylinder_ab",
+          "docs": [
+            "Draw a cylinder between points A and B with a certain radius.",
+            "",
+            "@note",
+            "A cylinder will not be displayed if the distance between points A and B is approximately zero.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param a Bottom point of the Cylinder",
+            "@param b Top point of the Cylinder",
+            "@param radius Cylinder radius",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "a",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "b",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "radius",
+              "type": "const real_t &",
+              "default": "0.5f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_box",
+          "c_name": "DebugDraw3D_draw_box",
+          "docs": [
+            "Draw a box",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param position Position of the Box",
+            "@param rotation Rotation of the box",
+            "@param size Size of the Box",
+            "@param color Primary color",
+            "@param is_box_centered Set where the center of the box will be. In the center or in the bottom corner",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "position",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "rotation",
+              "type": "const godot::Quaternion &",
+              "c_type": "const godot::Quaternion",
+              "basic_godot_type": "godot::Quaternion"
+            },
+            {
+              "name": "size",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "is_box_centered",
+              "type": "const bool &",
+              "default": "false",
+              "c_type": "const bool"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_box_ab",
+          "c_name": "DebugDraw3D_draw_box_ab",
+          "docs": [
+            "Draw a box between points A and B by rotating and scaling based on the up vector",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@note",
+            "A box will not be displayed if its dimensions are close to zero or if the up vector is approximately zero.",
+            "",
+            "@param a Start position",
+            "@param b End position",
+            "@param up Vertical vector by which the box will be aligned",
+            "@param color Primary color",
+            "@param is_ab_diagonal Set uses the diagonal between the corners or the diagonal between the centers of two edges",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "a",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "b",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "up",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "is_ab_diagonal",
+              "type": "const bool &",
+              "default": "true",
+              "c_type": "const bool"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_box_xf",
+          "c_name": "DebugDraw3D_draw_box_xf",
+          "docs": [
+            "Draw a box as in DebugDraw3D.draw_box",
+            "",
+            "@param transform Box transform",
+            "@param color Primary color",
+            "@param is_box_centered Set where the center of the box will be. In the center or in the bottom corner",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "transform",
+              "type": "const godot::Transform3D &",
+              "c_type": "const godot::Transform3D",
+              "basic_godot_type": "godot::Transform3D"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "is_box_centered",
+              "type": "const bool &",
+              "default": "true",
+              "c_type": "const bool"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_aabb",
+          "c_name": "DebugDraw3D_draw_aabb",
+          "docs": [
+            "Draw a box as in DebugDraw3D.draw_box, but based on the AABB",
+            "",
+            "@param aabb AABB",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "aabb",
+              "type": "const godot::AABB &",
+              "c_type": "const godot::AABB",
+              "basic_godot_type": "godot::AABB"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_aabb_ab",
+          "c_name": "DebugDraw3D_draw_aabb_ab",
+          "docs": [
+            "Draw the box as in DebugDraw3D.draw_aabb, but AABB is defined by the diagonal AB",
+            "",
+            "@param a Start position",
+            "@param b End position",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "a",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "b",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_line_hit",
+          "c_name": "DebugDraw3D_draw_line_hit",
+          "docs": [
+            "Draw line separated by hit point (billboard square) or not separated if `is_hit = false`.",
+            "",
+            "Some of the default settings can be overridden in DebugDraw3DConfig.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param start Start point",
+            "@param end End point",
+            "@param hit Hit point",
+            "@param is_hit Whether to draw the collision point",
+            "@param hit_size Size of the hit point",
+            "@param hit_color Color of the hit point and line before hit",
+            "@param after_hit_color Color of line after hit position",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "start",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "end",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "hit",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "is_hit",
+              "type": "const bool &",
+              "c_type": "const bool"
+            },
+            {
+              "name": "hit_size",
+              "type": "const real_t &",
+              "default": "0.25f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "hit_color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "after_hit_color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_line_hit_offset",
+          "c_name": "DebugDraw3D_draw_line_hit_offset",
+          "docs": [
+            "Draw line separated by hit point.",
+            "",
+            "Similar to DebugDraw3D.draw_line_hit, but instead of a hit point, an offset from the start point is used.",
+            "",
+            "Some of the default settings can be overridden in DebugDraw3DConfig.",
+            "",
+            "@param start Start point",
+            "@param end End point",
+            "@param is_hit Whether to draw the collision point",
+            "@param unit_offset_of_hit Unit offset on the line where the collision occurs",
+            "@param hit_size Size of the hit point",
+            "@param hit_color Color of the hit point and line before hit",
+            "@param after_hit_color Color of line after hit position",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "start",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "end",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "is_hit",
+              "type": "const bool &",
+              "c_type": "const bool"
+            },
+            {
+              "name": "unit_offset_of_hit",
+              "type": "const real_t &",
+              "default": "0.5f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "hit_size",
+              "type": "const real_t &",
+              "default": "0.25f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "hit_color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "after_hit_color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_line",
+          "c_name": "DebugDraw3D_draw_line",
+          "docs": [
+            "Draw a single line",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param a Start point",
+            "@param b End point",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "a",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "b",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_ray",
+          "c_name": "DebugDraw3D_draw_ray",
+          "docs": [
+            "Draw a ray.",
+            "",
+            "Same as DebugDraw3D.draw_line, but uses origin, direction and length instead of A and B.",
+            "",
+            "@param origin Origin",
+            "@param direction Direction",
+            "@param length Length",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "origin",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "direction",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "length",
+              "type": "const real_t &",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_lines_c",
+          "c_name": "DebugDraw3D_draw_lines_c",
+          "docs": [
+            "Draw an array of lines. Each line is two points, so the array must be of even size.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param lines An array of points of lines. 1 line = 2 vectors3. The array size must be even.",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "lines_data",
+              "type": "const godot::Vector3 *",
+              "c_type": "const godot::Vector3 *",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "lines_size",
+              "type": "const uint64_t &",
+              "c_type": "const uint64_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "arg_arrays": [
+            {
+              "data_name": "lines_data",
+              "data_idx": 0,
+              "size_name": "lines_size",
+              "size_idx": 1,
+              "array_type": "godot::PackedVector3Array",
+              "is_const": true
+            }
+          ]
+        },
+        {
+          "name": "draw_line_path_c",
+          "c_name": "DebugDraw3D_draw_line_path_c",
+          "docs": [
+            "Draw an array of lines.",
+            "",
+            "Unlike DebugDraw3D.draw_lines, here lines are drawn between each point in the array.",
+            "",
+            "The array can be of any size.",
+            "",
+            "@note",
+            "If the path size is equal to 1, then DebugDraw3D.draw_square will be used instead of drawing a line.",
+            "",
+            "@param path Sequence of points",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "path_data",
+              "type": "const godot::Vector3 *",
+              "c_type": "const godot::Vector3 *",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "path_size",
+              "type": "const uint64_t &",
+              "c_type": "const uint64_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "arg_arrays": [
+            {
+              "data_name": "path_data",
+              "data_idx": 0,
+              "size_name": "path_size",
+              "size_idx": 1,
+              "array_type": "godot::PackedVector3Array",
+              "is_const": true
+            }
+          ]
+        },
+        {
+          "name": "draw_arrowhead",
+          "c_name": "DebugDraw3D_draw_arrowhead",
+          "docs": [
+            "Draw the arrowhead",
+            "",
+            "@param transform godot::Transform3D of the Arrowhead",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "transform",
+              "type": "const godot::Transform3D &",
+              "c_type": "const godot::Transform3D",
+              "basic_godot_type": "godot::Transform3D"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_arrow",
+          "c_name": "DebugDraw3D_draw_arrow",
+          "docs": [
+            "Draw line with arrowhead",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@note",
+            "An arrow will not be displayed if the distance between points a and b is approximately zero.",
+            "",
+            "@param a Start point",
+            "@param b End point",
+            "@param color Primary color",
+            "@param arrow_size Size of the arrow",
+            "@param is_absolute_size Is `arrow_size` absolute or relative to the length of the string?",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "a",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "b",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "arrow_size",
+              "type": "const real_t &",
+              "default": "0.5f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "is_absolute_size",
+              "type": "const bool &",
+              "default": "false",
+              "c_type": "const bool"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_arrow_ray",
+          "c_name": "DebugDraw3D_draw_arrow_ray",
+          "docs": [
+            "Same as DebugDraw3D.draw_arrow, but uses origin, direction and length instead of A and B.",
+            "",
+            "@param origin Origin",
+            "@param direction Direction",
+            "@param length Length",
+            "@param color Primary color",
+            "@param arrow_size Size of the arrow",
+            "@param is_absolute_size Is `arrow_size` absolute or relative to the line length?",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "origin",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "direction",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "length",
+              "type": "const real_t &",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "arrow_size",
+              "type": "const real_t &",
+              "default": "0.5f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "is_absolute_size",
+              "type": "const bool &",
+              "default": "false",
+              "c_type": "const bool"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_arrow_path_c",
+          "c_name": "DebugDraw3D_draw_arrow_path_c",
+          "docs": [
+            "Draw a sequence of points connected by lines with arrows like DebugDraw3D.draw_line_path.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@note",
+            "If the path size is equal to 1, then DebugDraw3D.draw_square will be used instead of drawing a line.",
+            "",
+            "@param path Sequence of points",
+            "@param color Primary color",
+            "@param arrow_size Size of the arrow",
+            "@param is_absolute_size Is the `arrow_size` absolute or relative to the length of the line?",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "path_data",
+              "type": "const godot::Vector3 *",
+              "c_type": "const godot::Vector3 *",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "path_size",
+              "type": "const uint64_t &",
+              "c_type": "const uint64_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "arrow_size",
+              "type": "const real_t &",
+              "default": "0.75f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "is_absolute_size",
+              "type": "const bool &",
+              "default": "true",
+              "c_type": "const bool"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "arg_arrays": [
+            {
+              "data_name": "path_data",
+              "data_idx": 0,
+              "size_name": "path_size",
+              "size_idx": 1,
+              "array_type": "godot::PackedVector3Array",
+              "is_const": true
+            }
+          ]
+        },
+        {
+          "name": "draw_point_path_c",
+          "c_name": "DebugDraw3D_draw_point_path_c",
+          "docs": [
+            "Draw a sequence of points connected by lines using billboard squares or spheres like DebugDraw3D.draw_line_path.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@note",
+            "If the path size is equal to 1, then DebugDraw3D.draw_square or DebugDraw3D.draw_sphere will be used instead of drawing a line.",
+            "",
+            "@param path Sequence of points",
+            "@param type Type of points",
+            "@param points_color Color of points",
+            "@param lines_color Color of lines",
+            "@param size Size of squares",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "path_data",
+              "type": "const godot::Vector3 *",
+              "c_type": "const godot::Vector3 *",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "path_size",
+              "type": "const uint64_t &",
+              "c_type": "const uint64_t"
+            },
+            {
+              "name": "type",
+              "type": "const DebugDraw3D::PointType",
+              "default": "PointType::POINT_TYPE_SQUARE",
+              "c_type": "const DebugDraw3D::PointType",
+              "enum_type": {
+                "class": "DebugDraw3D",
+                "name": "PointType",
+                "type": "uint32_t"
+              }
+            },
+            {
+              "name": "size",
+              "type": "const real_t &",
+              "default": "0.25f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "points_color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "lines_color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "arg_arrays": [
+            {
+              "data_name": "path_data",
+              "data_idx": 0,
+              "size_name": "path_size",
+              "size_idx": 1,
+              "array_type": "godot::PackedVector3Array",
+              "is_const": true
+            }
+          ]
+        },
+        {
+          "name": "draw_points_c",
+          "c_name": "DebugDraw3D_draw_points_c",
+          "docs": [
+            "Draw a sequence of points using billboard squares or spheres.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param points Sequence of points",
+            "@param type Type of points",
+            "@param size Size of squares",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "points_data",
+              "type": "const godot::Vector3 *",
+              "c_type": "const godot::Vector3 *",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "points_size",
+              "type": "const uint64_t &",
+              "c_type": "const uint64_t"
+            },
+            {
+              "name": "type",
+              "type": "const DebugDraw3D::PointType",
+              "default": "DebugDraw3D::PointType::POINT_TYPE_SQUARE",
+              "c_type": "const DebugDraw3D::PointType",
+              "enum_type": {
+                "class": "DebugDraw3D",
+                "name": "PointType",
+                "type": "uint32_t"
+              }
+            },
+            {
+              "name": "size",
+              "type": "const real_t &",
+              "default": "0.25f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "arg_arrays": [
+            {
+              "data_name": "points_data",
+              "data_idx": 0,
+              "size_name": "points_size",
+              "size_idx": 1,
+              "array_type": "godot::PackedVector3Array",
+              "is_const": true
+            }
+          ]
+        },
+        {
+          "name": "draw_square",
+          "c_name": "DebugDraw3D_draw_square",
+          "docs": [
+            "Draw a square that will always be turned towards the camera",
+            "",
+            "@param position Center position of square",
+            "@param size Square size",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "position",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "size",
+              "type": "const real_t &",
+              "default": "0.2f",
+              "c_type": "const real_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_plane",
+          "c_name": "DebugDraw3D_draw_plane",
+          "docs": [
+            "Draws a plane of non-infinite size relative to the position of the current camera.",
+            "",
+            "The plane size is set based on the `Far` parameter of the current camera or with DebugDraw3DScopeConfig.set_plane_size.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param plane Plane data",
+            "@param color Primary color",
+            "@param anchor_point A point that is projected onto a Plane, and its projection is used as the center of the drawn plane",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "plane",
+              "type": "const godot::Plane &",
+              "c_type": "const godot::Plane",
+              "basic_godot_type": "godot::Plane"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "anchor_point",
+              "type": "const godot::Vector3 &",
+              "default": "godot::Vector3(INFINITY, INFINITY, INFINITY)",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_position",
+          "c_name": "DebugDraw3D_draw_position",
+          "docs": [
+            "Draw 3 intersecting lines with the given transformations",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param transform godot::Transform3D of lines",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "transform",
+              "type": "const godot::Transform3D &",
+              "c_type": "const godot::Transform3D",
+              "basic_godot_type": "godot::Transform3D"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_gizmo",
+          "c_name": "DebugDraw3D_draw_gizmo",
+          "docs": [
+            "Draw 3 lines with the given transformations and arrows at the ends",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param transform godot::Transform3D of lines",
+            "@param color Primary color",
+            "@param is_centered If `true`, then the lines will intersect in the center of the transform",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "transform",
+              "type": "const godot::Transform3D &",
+              "c_type": "const godot::Transform3D",
+              "basic_godot_type": "godot::Transform3D"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "is_centered",
+              "type": "const bool &",
+              "default": "false",
+              "c_type": "const bool"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_grid",
+          "c_name": "DebugDraw3D_draw_grid",
+          "docs": [
+            "Draw simple grid with given size and subdivision",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param origin Grid origin",
+            "@param x_size Direction and size of the X side. As an axis in the Basis.",
+            "@param y_size Direction and size of the Y side. As an axis in the Basis.",
+            "@param subdivision Number of cells for the X and Y axes",
+            "@param color Primary color",
+            "@param is_centered Draw lines relative to origin",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "origin",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "x_size",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "y_size",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "subdivision",
+              "type": "const godot::Vector2i &",
+              "c_type": "const godot::Vector2i",
+              "basic_godot_type": "godot::Vector2i"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "is_centered",
+              "type": "const bool &",
+              "default": "true",
+              "c_type": "const bool"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_grid_xf",
+          "c_name": "DebugDraw3D_draw_grid_xf",
+          "docs": [
+            "Draw a simple grid with a given transform and subdivision.",
+            "",
+            "Like DebugDraw3D.draw_grid, but instead of origin, x_size and y_size, a single transform is used.",
+            "",
+            "@param transform godot::Transform3D of the Grid",
+            "@param p_subdivision Number of cells for the X and Y axes",
+            "@param color Primary color",
+            "@param is_centered Draw lines relative to origin",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "transform",
+              "type": "const godot::Transform3D &",
+              "c_type": "const godot::Transform3D",
+              "basic_godot_type": "godot::Transform3D"
+            },
+            {
+              "name": "p_subdivision",
+              "type": "const godot::Vector2i &",
+              "c_type": "const godot::Vector2i",
+              "basic_godot_type": "godot::Vector2i"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "is_centered",
+              "type": "const bool &",
+              "default": "true",
+              "c_type": "const bool"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_camera_frustum",
+          "c_name": "DebugDraw3D_draw_camera_frustum",
+          "docs": [
+            "Draw camera frustum area.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param camera Camera node",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "camera",
+              "type": "const uint64_t",
+              "c_type": "const uint64_t",
+              "object_class": "godot::Camera3D"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "draw_camera_frustum_planes_c",
+          "c_name": "DebugDraw3D_draw_camera_frustum_planes_c",
+          "docs": [
+            "Draw the frustum area of the camera based on an array of 6 planes.",
+            "",
+            "@param camera_frustum Array of frustum planes",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "camera_frustum_data",
+              "type": "const godot::Plane *",
+              "c_type": "const godot::Plane *",
+              "basic_godot_type": "godot::Plane"
+            },
+            {
+              "name": "camera_frustum_size",
+              "type": "const uint64_t",
+              "c_type": "const uint64_t"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "arg_arrays": [
+            {
+              "data_name": "camera_frustum_data",
+              "data_idx": 0,
+              "size_name": "camera_frustum_size",
+              "size_idx": 1,
+              "array_type": "godot::Plane",
+              "is_const": true,
+              "not_godot_array_type": true
+            }
+          ]
+        },
+        {
+          "name": "draw_text_c",
+          "c_name": "DebugDraw3D_draw_text_c",
+          "docs": [
+            "Draw text using Label3D.",
+            "",
+            "@note",
+            "Outline can be changed using DebugDraw3DScopeConfig.set_text_outline_color and DebugDraw3DScopeConfig.set_text_outline_size.",
+            "The font can be changed using DebugDraw3DScopeConfig.set_text_font.",
+            "The text can be made to stay the same size regardless of distance using DebugDraw3DScopeConfig.set_text_fixed_size.",
+            "",
+            "[THERE WAS AN IMAGE]",
+            "",
+            "@param position Center position of Label",
+            "@param text Label's text",
+            "@param size Font size",
+            "@param color Primary color",
+            "@param duration The duration of how long the object will be visible"
+          ],
+          "args": [
+            {
+              "name": "position",
+              "type": "const godot::Vector3 &",
+              "c_type": "const godot::Vector3",
+              "basic_godot_type": "godot::Vector3"
+            },
+            {
+              "name": "text_string",
+              "type": "const char *",
+              "c_type": "const char *"
+            },
+            {
+              "name": "size",
+              "type": "const int",
+              "default": "32",
+              "c_type": "const int"
+            },
+            {
+              "name": "color",
+              "type": "const godot::Color &",
+              "default": "godot::Color(0, 0, 0, 0)",
+              "c_type": "const godot::Color",
+              "basic_godot_type": "godot::Color"
+            },
+            {
+              "name": "duration",
+              "type": "const real_t &",
+              "default": "0",
+              "c_type": "const real_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "arg_arrays": [
+            {
+              "data_name": "text_string",
+              "data_idx": 1,
+              "array_type": "godot::String",
+              "is_const": true
+            }
+          ]
+        }
+      ],
+      "type": "singleton",
+      "docs": [
+        "@brief",
+        "Singleton class for calling debugging 3D methods.",
+        "",
+        "You can use the project settings `debug_draw_3d/settings/3d` for additional customization.",
+        "",
+        "For example, `add_bevel_to_volumetric_geometry` allows you to remove or add a bevel for volumetric lines.",
+        "",
+        "[THERE WAS AN IMAGE]",
+        "",
+        "`use_icosphere` and `use_icosphere_for_hd` allow you to change the sphere mesh.",
+        "",
+        "[THERE WAS AN IMAGE]",
+        "",
+        "@note",
+        "Wireframe shapes and volumetric wireframes do not support translucency to avoid overlap issues and for better performance.",
+        "At this point, you can use translucency when drawing planes DebugDraw3D.draw_plane.",
+        "",
+        "---",
+        "@note",
+        "Objects created in `_physics_process` are processed separately from those created in `_process`,",
+        "so they will be deleted only in the first physics tick after rendering.",
+        "This allows to display objects even if several frames passed between physics ticks.",
+        "",
+        "---",
+        "@note",
+        "You can use this class anywhere, including in `_physics_process` and `_process` (and probably from other threads).",
+        "It is worth mentioning that physics ticks may not be called every frame or may be called several times in one frame.",
+        "So if you want to avoid multiple identical `draw_` calls, you can call `draw_` methods in `_process` or use such a check:",
+        "```python",
+        "var physics_tick_processed := false",
+        "func _process(delta: float) -> void:",
+        "\t# Reset after rendering frame",
+        "\tphysics_tick_processed = false",
+        "\t# some logic",
+        "",
+        "func _physics_process(delta: float) -> void:",
+        "\tif not physics_tick_processed:",
+        "\t\tphysics_tick_processed = true",
+        "\t\t# some DD3D logic",
+        "```",
+        "",
+        "---",
+        "@note",
+        "Due to the way Godot registers this addon, it is not possible to use the `draw_` methods",
+        "in the first few frames immediately after the project is launched."
+      ],
+      "properties": [
+        {
+          "name": "config",
+          "return": {
+            "type": "Ref<DebugDraw3DConfig>",
+            "c_type": "Ref<DebugDraw3DConfig>"
+          },
+          "set": "set_config",
+          "get": "get_config"
+        },
+        {
+          "name": "debug_enabled",
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "set": "set_debug_enabled",
+          "get": "is_debug_enabled"
+        }
+      ]
+    },
+    "DebugDraw3DStats": {
+      "enums": {},
+      "functions": [
+        {
+          "name": "get_instances",
+          "c_name": "DebugDraw3DStats_get_instances",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_instances",
+          "c_name": "DebugDraw3DStats_set_instances",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_lines",
+          "c_name": "DebugDraw3DStats_get_lines",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_lines",
+          "c_name": "DebugDraw3DStats_set_lines",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_instances_physics",
+          "c_name": "DebugDraw3DStats_get_instances_physics",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_instances_physics",
+          "c_name": "DebugDraw3DStats_set_instances_physics",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_lines_physics",
+          "c_name": "DebugDraw3DStats_get_lines_physics",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_lines_physics",
+          "c_name": "DebugDraw3DStats_set_lines_physics",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_total_geometry",
+          "c_name": "DebugDraw3DStats_get_total_geometry",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_total_geometry",
+          "c_name": "DebugDraw3DStats_set_total_geometry",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_visible_instances",
+          "c_name": "DebugDraw3DStats_get_visible_instances",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_visible_instances",
+          "c_name": "DebugDraw3DStats_set_visible_instances",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_visible_lines",
+          "c_name": "DebugDraw3DStats_get_visible_lines",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_visible_lines",
+          "c_name": "DebugDraw3DStats_set_visible_lines",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_total_visible",
+          "c_name": "DebugDraw3DStats_get_total_visible",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_total_visible",
+          "c_name": "DebugDraw3DStats_set_total_visible",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_time_filling_buffers_instances_usec",
+          "c_name": "DebugDraw3DStats_get_time_filling_buffers_instances_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_time_filling_buffers_instances_usec",
+          "c_name": "DebugDraw3DStats_set_time_filling_buffers_instances_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_time_filling_buffers_lines_usec",
+          "c_name": "DebugDraw3DStats_get_time_filling_buffers_lines_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_time_filling_buffers_lines_usec",
+          "c_name": "DebugDraw3DStats_set_time_filling_buffers_lines_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_time_filling_buffers_instances_physics_usec",
+          "c_name": "DebugDraw3DStats_get_time_filling_buffers_instances_physics_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_time_filling_buffers_instances_physics_usec",
+          "c_name": "DebugDraw3DStats_set_time_filling_buffers_instances_physics_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_time_filling_buffers_lines_physics_usec",
+          "c_name": "DebugDraw3DStats_get_time_filling_buffers_lines_physics_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_time_filling_buffers_lines_physics_usec",
+          "c_name": "DebugDraw3DStats_set_time_filling_buffers_lines_physics_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_total_time_filling_buffers_usec",
+          "c_name": "DebugDraw3DStats_get_total_time_filling_buffers_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_total_time_filling_buffers_usec",
+          "c_name": "DebugDraw3DStats_set_total_time_filling_buffers_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_time_culling_instances_usec",
+          "c_name": "DebugDraw3DStats_get_time_culling_instances_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_time_culling_instances_usec",
+          "c_name": "DebugDraw3DStats_set_time_culling_instances_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_time_culling_lines_usec",
+          "c_name": "DebugDraw3DStats_get_time_culling_lines_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_time_culling_lines_usec",
+          "c_name": "DebugDraw3DStats_set_time_culling_lines_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_total_time_culling_usec",
+          "c_name": "DebugDraw3DStats_get_total_time_culling_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_total_time_culling_usec",
+          "c_name": "DebugDraw3DStats_set_total_time_culling_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_total_time_spent_usec",
+          "c_name": "DebugDraw3DStats_get_total_time_spent_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_total_time_spent_usec",
+          "c_name": "DebugDraw3DStats_set_total_time_spent_usec",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_created_scoped_configs",
+          "c_name": "DebugDraw3DStats_get_created_scoped_configs",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_created_scoped_configs",
+          "c_name": "DebugDraw3DStats_set_created_scoped_configs",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_orphan_scoped_configs",
+          "c_name": "DebugDraw3DStats_get_orphan_scoped_configs",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_orphan_scoped_configs",
+          "c_name": "DebugDraw3DStats_set_orphan_scoped_configs",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_nodes_label3d_visible",
+          "c_name": "DebugDraw3DStats_get_nodes_label3d_visible",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_nodes_label3d_visible",
+          "c_name": "DebugDraw3DStats_set_nodes_label3d_visible",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_nodes_label3d_visible_physics",
+          "c_name": "DebugDraw3DStats_get_nodes_label3d_visible_physics",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_nodes_label3d_visible_physics",
+          "c_name": "DebugDraw3DStats_set_nodes_label3d_visible_physics",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_nodes_label3d_exists",
+          "c_name": "DebugDraw3DStats_get_nodes_label3d_exists",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_nodes_label3d_exists",
+          "c_name": "DebugDraw3DStats_set_nodes_label3d_exists",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_nodes_label3d_exists_physics",
+          "c_name": "DebugDraw3DStats_get_nodes_label3d_exists_physics",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_nodes_label3d_exists_physics",
+          "c_name": "DebugDraw3DStats_set_nodes_label3d_exists_physics",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "get_nodes_label3d_exists_total",
+          "c_name": "DebugDraw3DStats_get_nodes_label3d_exists_total",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_nodes_label3d_exists_total",
+          "c_name": "DebugDraw3DStats_set_nodes_label3d_exists_total",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            },
+            {
+              "name": "val",
+              "type": "int64_t",
+              "c_type": "int64_t"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "create",
+          "c_name": "DebugDraw3DStats_create",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "void *",
+            "c_type": "void *"
+          },
+          "self_return": false,
+          "private": true
+        },
+        {
+          "name": "create_nullptr",
+          "c_name": "DebugDraw3DStats_create_nullptr",
+          "docs": [],
+          "args": [],
+          "return": {
+            "type": "void *",
+            "c_type": "void *"
+          },
+          "self_return": false,
+          "private": true
+        },
+        {
+          "name": "destroy",
+          "c_name": "DebugDraw3DStats_destroy",
+          "docs": [],
+          "args": [
+            {
+              "name": "inst_ptr",
+              "type": "void *",
+              "c_type": "void *"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false,
+          "private": true
+        }
+      ],
+      "type": "refcounted",
+      "docs": [
+        "@brief",
+        "You can get statistics about 3D rendering from this class.",
+        "",
+        "All names try to reflect what they mean.",
+        "",
+        "To get an instance of this class with current statistics, use DebugDraw3D.get_render_stats.",
+        "",
+        "`instances` lets you know how many instances have been created.",
+        "",
+        "`instances_physics` reports how many instances were created inside `_physics_process`.",
+        "",
+        "`total_time_spent_usec` reports the time in microseconds spent to process everything and display the geometry on the screen."
+      ],
+      "properties": [
+        {
+          "name": "instances",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_instances",
+          "get": "get_instances"
+        },
+        {
+          "name": "lines",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_lines",
+          "get": "get_lines"
+        },
+        {
+          "name": "instances_physics",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_instances_physics",
+          "get": "get_instances_physics"
+        },
+        {
+          "name": "lines_physics",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_lines_physics",
+          "get": "get_lines_physics"
+        },
+        {
+          "name": "total_geometry",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_total_geometry",
+          "get": "get_total_geometry"
+        },
+        {
+          "name": "visible_instances",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_visible_instances",
+          "get": "get_visible_instances"
+        },
+        {
+          "name": "visible_lines",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_visible_lines",
+          "get": "get_visible_lines"
+        },
+        {
+          "name": "total_visible",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_total_visible",
+          "get": "get_total_visible"
+        },
+        {
+          "name": "time_filling_buffers_instances_usec",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_time_filling_buffers_instances_usec",
+          "get": "get_time_filling_buffers_instances_usec"
+        },
+        {
+          "name": "time_filling_buffers_lines_usec",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_time_filling_buffers_lines_usec",
+          "get": "get_time_filling_buffers_lines_usec"
+        },
+        {
+          "name": "time_filling_buffers_instances_physics_usec",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_time_filling_buffers_instances_physics_usec",
+          "get": "get_time_filling_buffers_instances_physics_usec"
+        },
+        {
+          "name": "time_filling_buffers_lines_physics_usec",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_time_filling_buffers_lines_physics_usec",
+          "get": "get_time_filling_buffers_lines_physics_usec"
+        },
+        {
+          "name": "total_time_filling_buffers_usec",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_total_time_filling_buffers_usec",
+          "get": "get_total_time_filling_buffers_usec"
+        },
+        {
+          "name": "time_culling_instances_usec",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_time_culling_instances_usec",
+          "get": "get_time_culling_instances_usec"
+        },
+        {
+          "name": "time_culling_lines_usec",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_time_culling_lines_usec",
+          "get": "get_time_culling_lines_usec"
+        },
+        {
+          "name": "total_time_culling_usec",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_total_time_culling_usec",
+          "get": "get_total_time_culling_usec"
+        },
+        {
+          "name": "total_time_spent_usec",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_total_time_spent_usec",
+          "get": "get_total_time_spent_usec"
+        },
+        {
+          "name": "created_scoped_configs",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_created_scoped_configs",
+          "get": "get_created_scoped_configs"
+        },
+        {
+          "name": "orphan_scoped_configs",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_orphan_scoped_configs",
+          "get": "get_orphan_scoped_configs"
+        },
+        {
+          "name": "nodes_label3d_visible",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_nodes_label3d_visible",
+          "get": "get_nodes_label3d_visible"
+        },
+        {
+          "name": "nodes_label3d_visible_physics",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_nodes_label3d_visible_physics",
+          "get": "get_nodes_label3d_visible_physics"
+        },
+        {
+          "name": "nodes_label3d_exists",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_nodes_label3d_exists",
+          "get": "get_nodes_label3d_exists"
+        },
+        {
+          "name": "nodes_label3d_exists_physics",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_nodes_label3d_exists_physics",
+          "get": "get_nodes_label3d_exists_physics"
+        },
+        {
+          "name": "nodes_label3d_exists_total",
+          "return": {
+            "type": "int64_t",
+            "c_type": "int64_t"
+          },
+          "set": "set_nodes_label3d_exists_total",
+          "get": "get_nodes_label3d_exists_total"
+        }
+      ]
+    },
+    "DebugDrawManager": {
+      "enums": {},
+      "functions": [
+        {
+          "name": "clear_all",
+          "c_name": "DebugDrawManager_clear_all",
+          "docs": [
+            "Clear all 2D and 3D geometry"
+          ],
+          "args": [],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "set_debug_enabled",
+          "c_name": "DebugDrawManager_set_debug_enabled",
+          "docs": [
+            "Set whether to display 2D and 3D debug graphics"
+          ],
+          "args": [
+            {
+              "name": "value",
+              "type": "bool",
+              "c_type": "bool"
+            }
+          ],
+          "return": {
+            "type": "void",
+            "c_type": "void"
+          },
+          "self_return": false
+        },
+        {
+          "name": "is_debug_enabled",
+          "c_name": "DebugDrawManager_is_debug_enabled",
+          "docs": [
+            "Whether debug 2D and 3D graphics are disabled"
+          ],
+          "args": [],
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "self_return": false
+        }
+      ],
+      "type": "singleton",
+      "docs": [
+        "@brief",
+        "The main singleton class that handles DebugDraw2D and DebugDraw3D.",
+        "",
+        "Several additional settings can be found in the project settings.",
+        "",
+        "@note The following settings require a restart.",
+        "",
+        "`debug_draw_3d/settings/initial_debug_state` sets the initial debugging state.",
+        "",
+        "`debug_draw_3d/settings/common/DebugDrawManager_singleton_aliases` sets aliases for DebugDrawManager to be registered as additional singletons.",
+        "",
+        "`debug_draw_3d/settings/common/DebugDraw2D_singleton_aliases` sets aliases for DebugDraw2D to be registered as additional singletons.",
+        "",
+        "`debug_draw_3d/settings/common/DebugDraw3D_singleton_aliases` sets aliases for DebugDraw3D to be registered as additional singletons.",
+        "",
+        "Using these aliases you can reference singletons with shorter words:",
+        "",
+        "```python",
+        "var _s = Dbg3.new_scoped_config().set_thickness(0.025).set_center_brightness(0.7)",
+        "Dbg3.draw_grid_xf(%Grid.global_transform, Vector2i(10,10), Color.LIGHT_GRAY)",
+        "Dbg2.set_text(\"Frametime\", delta)",
+        "```"
+      ],
+      "properties": [
+        {
+          "name": "debug_enabled",
+          "return": {
+            "type": "bool",
+            "c_type": "bool"
+          },
+          "set": "set_debug_enabled",
+          "get": "is_debug_enabled"
+        }
+      ]
+    }
+  }
+}

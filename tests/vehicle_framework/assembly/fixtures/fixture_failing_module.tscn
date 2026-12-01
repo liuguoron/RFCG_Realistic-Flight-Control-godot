@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tests/vehicle_framework/assembly/fixtures/fixture_failing_module.gd" id="1_fail"]
+
+[node name="AssemblyFailingModule" type="Node"]
+script = ExtResource("1_fail")

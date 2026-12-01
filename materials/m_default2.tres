@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://oeui2411qm8b"]
+
+[ext_resource type="Shader" uid="uid://dn22ie4asmsk" path="res://shaders/world_space_shader.gdshader" id="1_5b3kd"]
+[ext_resource type="Texture2D" uid="uid://dw1aasqjd0rds" path="res://textures/checker_mask_01.png" id="2_16rrh"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_5b3kd")
+shader_parameter/checker_tex = ExtResource("2_16rrh")
+shader_parameter/color = Color(0.26913655, 0.5962834, 0.6321951, 1)

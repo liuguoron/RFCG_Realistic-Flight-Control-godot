@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://sxtw8fme7g63"]
+
+[ext_resource type="PackedScene" uid="uid://c3sccy6x0ht5j" path="res://addons/debug_draw_3d/examples_dd3d/DD3DDemo.tscn" id="2"]
+[ext_resource type="Script" uid="uid://dnf8ejsrnlvxb" path="res://addons/debug_draw_3d/examples_dd3d/DD3DDemoCS.cs" id="2_ipqea"]
+
+[node name="DD3DDemoCS" unique_id=23992478 instance=ExtResource("2")]
+script = ExtResource("2_ipqea")
+
+[node name="MusicPlayer" parent="MusicVisualizer" parent_id_path=PackedInt32Array(460546512) index="2" unique_id=1199701566]
+bus = &"Master"
+
+[node name="Settings" parent="." index="23" unique_id=1144860878]
+switch_to_scene = "res://examples_dd3d/DD3DDemo.tscn"
+
+[node name="Label" parent="Settings/HBox/VBoxContainer" parent_id_path=PackedInt32Array(588423093) index="1" unique_id=1717296161]
+text = "C# example"
+
+[node name="SwitchLang" parent="Settings/HBox/VBox/SettingsPanel/VBox" parent_id_path=PackedInt32Array(1574544028) index="13" unique_id=78753027]
+text = "Switch to GDScript"

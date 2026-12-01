@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://drv5yv26kvt70"]
+
+[ext_resource type="Script" uid="uid://bsdi68r6gks03" path="res://misc/physics_test/spawner.gd" id="1_nl7av"]
+[ext_resource type="PackedScene" uid="uid://nd6q87u3smbr" path="res://misc/physics_test/cylinder_rigid.tscn" id="3_2e6ad"]
+[ext_resource type="PackedScene" uid="uid://bdrrvu22kfmrl" path="res://misc/physics_test/cube_ridgid.tscn" id="3_vrp5f"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jc82r"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.4627451)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nl7av"]
+material = SubResource("StandardMaterial3D_jc82r")
+size = Vector3(0.5, 0.5, 0.5)
+
+[node name="PhysicsSpawner" type="Node3D" unique_id=532221040]
+script = ExtResource("1_nl7av")
+object_scenes = Array[PackedScene]([ExtResource("3_2e6ad"), ExtResource("3_vrp5f")])
+spawn_interval = 0.05
+enable_total_limit = true
+max_total_spawns = 2000
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1371103961]
+mesh = SubResource("BoxMesh_nl7av")

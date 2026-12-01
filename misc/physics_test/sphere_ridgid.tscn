@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://qii2u0omgowe"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_wpdvm"]
+friction = 0.5
+bounce = 0.2
+
+[sub_resource type="SphereMesh" id="SphereMesh_ydmu0"]
+radius = 0.2
+height = 0.4
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_08pua"]
+radius = 0.2
+
+[node name="CubeRidgid" type="RigidBody3D" unique_id=208087161]
+physics_material_override = SubResource("PhysicsMaterial_wpdvm")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1526775758]
+mesh = SubResource("SphereMesh_ydmu0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=23360042]
+shape = SubResource("SphereShape3D_08pua")

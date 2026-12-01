@@ -1,0 +1,16 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://d0eiu1pw5ck61"
+
+[deps]
+
+source_file="res://tests/vehicle_framework/golden/attitude_step.csv"
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

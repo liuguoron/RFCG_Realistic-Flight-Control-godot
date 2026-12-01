@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bdrrvu22kfmrl"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_wpdvm"]
+friction = 0.5
+bounce = 0.1
+
+[sub_resource type="BoxMesh" id="BoxMesh_mxu4l"]
+size = Vector3(0.4, 0.25, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mxu4l"]
+size = Vector3(0.4, 0.25, 0.3)
+
+[node name="CubeRidgid" type="RigidBody3D" unique_id=208087161]
+collision_layer = 4
+physics_material_override = SubResource("PhysicsMaterial_wpdvm")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1526775758]
+mesh = SubResource("BoxMesh_mxu4l")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1492283507]
+shape = SubResource("BoxShape3D_mxu4l")
