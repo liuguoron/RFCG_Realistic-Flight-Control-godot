@@ -215,6 +215,8 @@ More detail lives in `docs/vehicle_framework/`:
   *"MH-6 Little Bird [Low Poly]"* by **Muhamad Mirza Arrafi**, modified (split into fuselage and
   rotors, re-exported as glTF, baked into Godot meshes).
 - **Base project** — started from Kextex's *Vehicle Modeling Toolkit Demo* (MIT code, CC0 demo assets).
+- **Textures** — `helipad.png` is CC0 from that demo; `checker_mask_01.png` is MIT, from the
+  *Blueprint Prototype Texture* pack by bane.
 - **Debug Draw 3D addon** — MIT, by Dmitriy Salnikov.
 
 Full attribution and asset provenance: [CREDITS.md](CREDITS.md).
@@ -240,3 +242,5 @@ Full attribution and asset provenance: [CREDITS.md](CREDITS.md).
   (MIT code, CC0 demo assets): the project this one started from.
 - *"MH-6 Little Bird [Low Poly]"* by
   [Muhamad Mirza Arrafi](https://sketchfab.com/MirzaArrafiERV_45), licensed CC BY 4.0.
+- *Blueprint Prototype Texture* by [bane](https://store.godotengine.org/asset/bane/blueprint-prototype-textures/),
+  licensed MIT.

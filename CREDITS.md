@@ -1,12 +1,12 @@
 # Credits and asset provenance
 
-Four licenses apply to this repository:
-
 | Scope | License |
 | --- | --- |
 | Source code written for this repository (`*.gd`, scenes, tests, docs) | MIT — [LICENSE.txt](LICENSE.txt) |
 | Code inherited from the project this one started from | MIT (Kextex) |
 | MH-6 3D model, its textures and the meshes baked from it | CC BY 4.0 (Muhamad Mirza Arrafi) |
+| `textures/checker_mask_01.png` | MIT (bane / A840w) |
+| `textures/helipad.png` | CC0 (Kextex demo assets) |
 | `addons/debug_draw_3d` | MIT (Dmitriy Salnikov) |
 
 `LICENSE.txt` covers the code only. The art is licensed separately, as described below.
@@ -45,10 +45,10 @@ were removed.
 
 **Changes made to the original** (CC BY 4.0 requires this to be stated): the downloaded model was
 split in Blender into a fuselage, a main rotor and a tail rotor, each exported as glTF 2.0; three
-lower-detail variants (fuselage, main rotor, tail rotor) were exported as well; Godot imported the GLBs and baked
-them into the `ArrayMesh` `.tres` resources used by the vehicle scene, and extracted the embedded
-textures to `*_Image_0.jpg` / `*_Image_1.png`. The files below are therefore **modified versions**
-of the original model, not the original download.
+lower-detail variants (fuselage, main rotor, tail rotor) were exported as well; Godot imported the
+GLBs and baked them into the `ArrayMesh` `.tres` resources used by the vehicle scene, and extracted
+the embedded textures to `*_Image_0.jpg` / `*_Image_1.png`. The files below are therefore
+**modified versions** of the original model, not the original download.
 
 | Path | Contents |
 | --- | --- |
@@ -64,16 +64,22 @@ If you reuse the model, a compliant attribution line is:
 > "MH-6 Little Bird [Low Poly]" by Muhamad Mirza Arrafi (Sketchfab), licensed under CC BY 4.0.
 > Modified: split into fuselage and rotor parts, re-exported as glTF, baked into Godot meshes.
 
-## Assets created for this repository
+## Other third-party assets
 
-These carry no third-party license; they were made for this project (or are trivial geometric
-patterns). They are released under the same MIT terms as the code.
+| Path | Item | Author | License |
+| --- | --- | --- | --- |
+| `textures/helipad.png` | helipad ring decal, taken from the Kextex demo project | Kextex | CC0 (demo assets) |
+| `textures/checker_mask_01.png` | 1 m calibration checker, renamed copy from the **Blueprint Prototype Texture** pack | **bane** ([A840w](https://github.com/A840w/blueprint-prototype-textures)) | MIT — <https://store.godotengine.org/asset/bane/blueprint-prototype-textures/> |
+
+The Blueprint Prototype Texture pack is MIT-licensed: *"Free for personal and commercial use.
+Attribution appreciated but not required."* Its permission notice is the same MIT text as
+[LICENSE.txt](LICENSE.txt), with **Copyright © bane**.
+
+## Assets created for this repository
 
 | Path | Contents |
 | --- | --- |
-| `textures/helipad.png` | helipad ring decal used by the demo scene |
-| `textures/checker_mask_01.png` | 1 m calibration checker sampled by `shaders/world_space_shader.gdshader` |
-| `shaders/world_space_shader.gdshader`, `materials/m_default*.tres` | triplanar debug/test material |
+| `shaders/world_space_shader.gdshader`, `materials/m_default*.tres` | triplanar debug/test material (samples the blueprint checker above) |
 | `environments/*.tres` | procedural `Environment` + `PhysicalSkyMaterial`, no external textures |
 
 ## Third-party code
