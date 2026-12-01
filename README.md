@@ -210,9 +210,14 @@ More detail lives in `docs/vehicle_framework/`:
 
 ## License
 
-Code and documentation are released under the **MIT License** — see [LICENSE.txt](LICENSE.txt).
-The bundled Debug Draw 3D addon is MIT-licensed by its author. Art assets are listed with their
-provenance in [CREDITS.md](CREDITS.md); check it before redistributing the meshes and textures.
+- **Code and documentation** — MIT, see [LICENSE.txt](LICENSE.txt).
+- **MH-6 3D model** (`vehicle/visuals/mh6/`) — [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/):
+  *"MH-6 Little Bird [Low Poly]"* by **Muhamad Mirza Arrafi**, modified (split into fuselage and
+  rotors, re-exported as glTF, baked into Godot meshes).
+- **Base project** — started from Kextex's *Vehicle Modeling Toolkit Demo* (MIT code, CC0 demo assets).
+- **Debug Draw 3D addon** — MIT, by Dmitriy Salnikov.
+
+Full attribution and asset provenance: [CREDITS.md](CREDITS.md).
 
 ## 中文简介
 
@@ -225,9 +230,13 @@ provenance in [CREDITS.md](CREDITS.md); check it before redistributing the meshe
 - 操作：`W/S` 俯仰、`A/D` 滚转、`Q/E` 偏航、`R/F` 总距、`T` 切换增稳模式、`M` 切换键鼠方案；
   鼠标方案下鼠标给目标姿态，`Shift` 精调，右键自由视角。
 - 测试：`pwsh -File tests/vehicle_framework/run_mh6_tests.ps1 -Godot <Godot 控制台程序路径>`。
-- 许可：代码 MIT；第三方资产与插件来源见 `CREDITS.md`。
+- 许可：代码 MIT；MH-6 模型 CC BY 4.0（作者 Muhamad Mirza Arrafi，已做拆分重导出）；第三方资产与插件来源见 `CREDITS.md`。
 
 ## Acknowledgements
 
 - [Godot Engine](https://godotengine.org/) and [Jolt Physics](https://github.com/jrouwe/JoltPhysics).
 - [Debug Draw 3D](https://github.com/DmitriySalnikov/godot_debug_draw_3d) by Dmitriy Salnikov (MIT).
+- [Kextex — Vehicle Modeling Toolkit Demo](https://kextex.itch.io/modular-vehicle-simulation-in-godot-4)
+  (MIT code, CC0 demo assets): the project this one started from.
+- *"MH-6 Little Bird [Low Poly]"* by
+  [Muhamad Mirza Arrafi](https://sketchfab.com/MirzaArrafiERV_45), licensed CC BY 4.0.
