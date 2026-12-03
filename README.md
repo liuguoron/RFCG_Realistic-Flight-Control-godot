@@ -55,7 +55,8 @@ headless regression suites with golden traces.
 
 1. Import `project.godot` with Godot 4.7.
 2. Open `levels/mh6_little_bird_demo.tscn` and press **F6** (run the current scene).
-3. The helicopter starts on the helipad with the engine spooling up.
+3. The helicopter sits on the helipad with the engine off — hold **R** for three seconds to
+   start the turbine, then keep holding to add collective and lift off.
 
 ### Controls
 
@@ -75,6 +76,43 @@ The scheme switch is **M**; the FCS assist policy cycles with **T**.
 
 Mouse-flight sensitivity, pitch limits, bank limits and the precision scale are exported on
 `MMTHeliPlayerController` and can be tuned per scene instance.
+
+## Web build (itch.io / HTML5)
+
+The demo can be exported to the browser. Web export only supports the **Compatibility**
+renderer, and this level is authored for Forward+ with physical light units, so a few values
+have to be swapped at export time — a real sun energy instead of lux, a procedural sky instead
+of the physical one, no baked emission on the MH-6 materials, and alpha blending instead of the
+glass depth pre-pass. `tools/export_web.ps1` does all of that, exports, and restores the
+checked-in files afterwards, so the repository is never left modified.
+
+Requirements:
+
+- Godot **4.7.x standard** (non-.NET) — .NET builds cannot export to the web;
+- the matching **export templates** for that version;
+- the Debug Draw 3D web libraries, already committed under `addons/debug_draw_3d/libs/`
+  (MIT, see `THIRD_PARTY_NOTICES.txt`).
+
+```powershell
+# from the repository root
+pwsh -File tools/export_web.ps1
+
+# or point at the binary explicitly
+pwsh -File tools/export_web.ps1 -Godot "C:\path\to\Godot_v4.7.2-stable_win64_console.exe"
+```
+
+The script writes `build/web/index.html`, copies `LICENSE.txt`, `CREDITS.md` and
+`THIRD_PARTY_NOTICES.txt` next to it, and packs everything into
+`build/mh6-little-bird-html5.zip`. That zip is what itch.io expects: upload it as an **HTML5**
+project with a 1280×720 viewport and “played in the browser” enabled; no SharedArrayBuffer is
+needed because the build is single-threaded.
+
+Two browser-specific notes:
+
+- the pointer cannot be locked until the page has seen a user gesture, so switching to the mouse
+  scheme with **M** (or clicking the canvas) is what captures the cursor on the web;
+- the `Helipad` decal and the physical-sky look are Forward+ features and do not render the same
+  way in Compatibility — the flight model and the HUD are unaffected.
 
 ## How the flight model is put together
 

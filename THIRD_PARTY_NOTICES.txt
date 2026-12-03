@@ -1,0 +1,72 @@
+THIRD-PARTY NOTICES
+===================
+
+This build of "MH-6 Little Bird Flight Model" contains the third-party
+components and assets listed below. The project's own source code is
+licensed under the MIT License; see LICENSE.txt.
+
+1. Godot Engine 4.7.2
+   Copyright (c) 2014-present Godot Engine contributors.
+   MIT License. https://godotengine.org/license
+
+2. Debug Draw 3D 1.7.3 (addons/debug_draw_3d)
+   Copyright (c) Dmitriy Salnikov.
+   MIT License. https://github.com/DmitriySalnikov/godot_debug_draw_3d
+
+3. Vehicle Modeling Toolkit Demo (base project code this repository started from)
+   Copyright (c) Kextex.
+   MIT License. https://kextex.itch.io/modular-vehicle-simulation-in-godot-4
+
+4. Blueprint Prototype Texture (textures/checker_mask_01.png)
+   Copyright (c) bane (A840w).
+   MIT License. https://github.com/A840w/blueprint-prototype-textures
+
+MIT License
+-----------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The MIT text above applies separately to each of the copyright holders in
+items 1-4.
+
+5. MH-6 Little Bird [Low Poly] - 3D model
+   Author: Muhamad Mirza Arrafi (Sketchfab: @MirzaArrafiERV_45)
+   Source: https://sketchfab.com/3d-models/mh-6-little-bird-low-poly-d7068144bfeb4d91bde5d30755657d97
+   License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+            https://creativecommons.org/licenses/by/4.0/
+
+   Modifications: the original model was split in Blender into a fuselage,
+   a main rotor and a tail rotor and re-exported as glTF 2.0; reduced-detail
+   variants were exported as well; Godot imported the glTF files and baked
+   them into ArrayMesh resources; the embedded textures were extracted to
+   separate image files. The files in this build are therefore modified
+   versions of the original model, not the original download.
+
+   Attribution line for reuse:
+   "MH-6 Little Bird [Low Poly]" by Muhamad Mirza Arrafi (Sketchfab),
+   licensed under CC BY 4.0. Modified: split into fuselage and rotor parts,
+   re-exported as glTF, baked into Godot meshes.
+
+6. Helipad ring decal (textures/helipad.png)
+   From the Kextex demo assets, released under CC0 1.0 Universal.
+   https://creativecommons.org/publicdomain/zero/1.0/
+
+7. Godot logo (icon.svg)
+   Copyright (c) Godot Engine contributors.
+   Creative Commons Attribution 4.0 International (CC BY 4.0).
